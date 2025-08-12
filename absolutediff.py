@@ -1,0 +1,6 @@
+def minimumAbsDifference(arr):
+    arr.sort()
+    diff = min(arr[i+1]-arr[i] for i in range(len(arr)-1))
+    return [[arr[i], arr[i+1]] for i in range(len(arr)-1) if arr[i+1]-arr[i] == diff]
+
+print(minimumAbsDifference([4,2,1,3]))  
